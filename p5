@@ -1,0 +1,6 @@
+total_minutes = int(input("Enter the total minutes: "))
+
+hours = total_minutes // 60
+minutes = total_minutes % 60
+
+print(hours, "h", minutes, "min")
