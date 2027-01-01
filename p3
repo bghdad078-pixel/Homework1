@@ -1,0 +1,6 @@
+usd = float(input("Enter the amount in USD: "))
+rate = float(input("Enter today's exchange rate: "))
+
+iqd = usd * rate
+
+print("Amount in IQD =", f"{iqd:,.0f}")
