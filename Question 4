@@ -1,0 +1,15 @@
+# Question 4: Largest of Three
+
+A = float(input("Enter A: "))
+B = float(input("Enter B: "))
+C = float(input("Enter C: "))
+
+largest = A
+
+if B > largest:
+    largest = B
+
+if C > largest:
+    largest = C
+
+print("Largest =", largest)
